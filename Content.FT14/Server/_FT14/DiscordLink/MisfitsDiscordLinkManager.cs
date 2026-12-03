@@ -40,7 +40,7 @@ public sealed class MisfitsDiscordLinkManager
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly DiscordRoleSyncManager _roleSync = default!; // #Cythisiax Added - Discord roles to admin ranks and rep whitelists
 
-    private static readonly ResPath SupporterRoleMappingsPath = new("/_Misfits/Supporter/discord_role_mappings.json");
+    private static readonly ResPath SupporterRoleMappingsPath = new("/_FT14/Supporter/discord_role_mappings.json");
 
     // no 0 O 1 I so codes are easy to read and type
     private const string CodeLetters = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
