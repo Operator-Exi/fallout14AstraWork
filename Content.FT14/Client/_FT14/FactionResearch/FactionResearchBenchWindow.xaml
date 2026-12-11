@@ -1,5 +1,7 @@
 <!-- #Cythisiax Added - window layout for the faction research bench -->
 <controls:FancyWindow xmlns="https://spacestation14.io"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Content.Client._ft14.FactionResearch.FactionResearchBenchWindow"
         xmlns:controls="using:Content.Client.UserInterface.Controls"
         xmlns:research="clr-namespace:Content.Client._ft14.FactionResearch"
         Title="{Loc 'faction-research-window-title'}"
