@@ -28,7 +28,7 @@
   description: Looks like Christmas came early!
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: tourtiere
   - type: SliceableFood
     count: 4
@@ -60,7 +60,7 @@
   description: A wedge of spiced meat pie.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: tourtiere-slice
   - type: SolutionContainerManager
     solutions:
@@ -90,7 +90,7 @@
   description: A tin of gooey little tarts.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: buttertarts
   - type: SliceableFood
     count: 4
@@ -121,7 +121,7 @@
   description: Its going to drip on your shirt, get over it.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: buttertart
   - type: SolutionContainerManager
     solutions:

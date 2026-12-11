@@ -211,7 +211,7 @@
   description: Whoever made this forgot the spikes.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: beavertail
   - type: Item
     size: Small
@@ -236,7 +236,7 @@
   description: A tray of creamy looking three-layer bars. You werent supposed to bake these.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: nanaimo-tray
   - type: Item
     size: Normal
@@ -266,7 +266,7 @@
   description: A slab of chocolate, custard and coconut. Nobody remembers what the hell Nanaimo was, but these are pretty good.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: nanaimo-bar
   - type: SolutionContainerManager
     solutions:
@@ -291,7 +291,7 @@
   description: Swirled, sticky and drowning in icing. You gonna eat that?
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: cinnamonbun
   - type: Item
     size: Small
@@ -316,7 +316,7 @@
   description: Damn that looks nice, wait...is that a cornmeal crust?
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     layers:
     - state: windsor
   - type: SliceableFood
@@ -345,7 +345,7 @@
   description: A slice of something worth fighting over.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     layers:
     - state: windsor-slice
   - type: SolutionContainerManager

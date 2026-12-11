@@ -264,7 +264,7 @@
   - type: Food
     transferAmount: 10
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: californiaroll
   - type: SolutionContainerManager
     solutions:

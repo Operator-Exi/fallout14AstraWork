@@ -95,7 +95,7 @@
   description: Fries and cheese curds drowned in gravy, eh?
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: poutine
   - type: SolutionContainerManager
     solutions:
@@ -120,7 +120,7 @@
   description: Your fingers are going to smell like this for a week.
   components:
   - type: Sprite
-    sprite: _Misfits/Objects/Consumable/Food/canadian.rsi
+    sprite: _FT14/Objects/Consumable/Food/canadian.rsi
     state: gingerbeef
   - type: SolutionContainerManager
     solutions:

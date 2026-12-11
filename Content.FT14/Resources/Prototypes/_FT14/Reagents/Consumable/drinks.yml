@@ -49,7 +49,7 @@
   flavor: mayojito
   color: "#6FBE44"
   metamorphicSprite:
-    sprite: _Misfits/Objects/Consumable/Drinks/mayojito.rsi
+    sprite: _FT14/Objects/Consumable/Drinks/mayojito.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
@@ -97,7 +97,7 @@
   flavor: caesar
   color: "#c4412c"
   metamorphicSprite:
-    sprite: _Misfits/Objects/Consumable/Drinks/caesar.rsi
+    sprite: _FT14/Objects/Consumable/Drinks/caesar.rsi
     state: icon_empty
   metamorphicMaxFillLevels: 5
   metamorphicFillBaseName: fill-
